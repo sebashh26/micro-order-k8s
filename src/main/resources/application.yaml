@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: micro-order-k8s
+   #cuando hago mvn clean isntall espra hasta la conexion de base de datos y da erro de test, para evitar q de error de conexion hast q pueda levantar la base hacer elo siguiente
+  autoconfigure:
+    exclude:
+      - org.springframework.boot.r2dbc.autoconfigure.R2dbcAutoConfiguration
+
+server:
+  port: 8081
+
+
+
